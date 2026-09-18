@@ -1,0 +1,146 @@
+{
+  "label": "baseline_q8",
+  "model": "models/qwen2.5-1.5b-instruct-q8_0.gguf",
+  "draft": null,
+  "params": {
+    "model": "models/qwen2.5-1.5b-instruct-q8_0.gguf",
+    "draft": null,
+    "port": null,
+    "label": "baseline_q8",
+    "ctx": 4096,
+    "extra": "",
+    "ngl": 99,
+    "spec_type": "process",
+    "n_evals": 24
+  },
+  "pps": null,
+  "tps": 55.18,
+  "tps_stream": 53.77,
+  "ttft_s": 0.048,
+  "wall_best_s": 5.44,
+  "tokens_best": 300,
+  "eval_score": "13/24",
+  "eval_pct": 54.2,
+  "details": [
+    {
+      "id": "math1",
+      "ok": true,
+      "text": "126"
+    },
+    {
+      "id": "math2",
+      "ok": false,
+      "text": "13.33"
+    },
+    {
+      "id": "math3",
+      "ok": false,
+      "text": "27"
+    },
+    {
+      "id": "math4",
+      "ok": false,
+      "text": "30"
+    },
+    {
+      "id": "math5",
+      "ok": true,
+      "text": "9"
+    },
+    {
+      "id": "math6",
+      "ok": false,
+      "text": "7"
+    },
+    {
+      "id": "cs1",
+      "ok": false,
+      "text": "Freeze"
+    },
+    {
+      "id": "cs2",
+      "ok": true,
+      "text": "Cold"
+    },
+    {
+      "id": "cs3",
+      "ok": false,
+      "text": "You shouldn't put a metal spoon in a running microwave because metal conducts electricity and can cause the microwave to shut off, potentially damaging the appliance."
+    },
+    {
+      "id": "cs4",
+      "ok": false,
+      "text": "north"
+    },
+    {
+      "id": "fact1",
+      "ok": true,
+      "text": "Canberra"
+    },
+    {
+      "id": "fact2",
+      "ok": true,
+      "text": "Mercury"
+    },
+    {
+      "id": "fact3",
+      "ok": true,
+      "text": "William Shakespeare"
+    },
+    {
+      "id": "fact4",
+      "ok": true,
+      "text": "Au"
+    },
+    {
+      "id": "fact5",
+      "ok": true,
+      "text": "1945"
+    },
+    {
+      "id": "fact6",
+      "ok": true,
+      "text": "Heart"
+    },
+    {
+      "id": "reason1",
+      "ok": false,
+      "text": "Yes, it logically follows that some roses fade quickly. Since all roses are flowers and some flowers fade quickly, it is a subset relationship, and therefore, some roses must fade quickly."
+    },
+    {
+      "id": "reason2",
+      "ok": false,
+      "text": "Nana"
+    },
+    {
+      "id": "code1",
+      "ok": true,
+      "text": "```python\ndef reverse_string(s):\n    \"\"\"\n    Reverses the given string and returns the reversed string.\n    \n    Parameters:\n    s (str): The string to be reversed.\n    \n    Returns:\n    str: The reversed string.\n    \"\"\"\n    return s[::-1]\n\n# Example usage\nprint(reverse_string(\"hello\"))  # Output: \""
+    },
+    {
+      "id": "code2",
+      "ok": true,
+      "text": "0\n1\n4"
+    },
+    {
+      "id": "lang1",
+      "ok": true,
+      "text": "The cat was chased by the dog."
+    },
+    {
+      "id": "lang2",
+      "ok": true,
+      "text": "cold"
+    },
+    {
+      "id": "fmt1",
+      "ok": false,
+      "text": "Primary colors are the colors that cannot be created by mixing other colors. They are:\n\n1. Red\n2. Blue\n3. Yellow"
+    },
+    {
+      "id": "fmt2",
+      "ok": false,
+      "text": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions, with shorter blue wavelengths being scattered more than longer red wavelengths, creating the blue color we see."
+    }
+  ]
+}

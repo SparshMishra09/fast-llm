@@ -1,0 +1,12 @@
+0.00.641.721 W common_fit_params: failed to fit params to free device memory: n_gpu_layers already set by user to 99, abort
+0.00.885.174 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.808.077 I cmn          init: llama threadpool init, n_threads = 6
+0.16.089.023 I 
+0.16.089.096 I system_info: n_threads = 6 (n_threads_batch = 6) / 12 | CUDA : ARCHS = 500,610,700,750,800,860,890,900 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.16.089.108 I perplexity: tokenizing the input ..
+0.16.171.284 I perplexity: tokenization took 82.17 ms
+0.16.171.430 I perplexity: calculating perplexity over 18 chunks, n_ctx=2048, batch_size=2048, n_seq=1
+0.33.491.379 I perplexity: 17.32 seconds per pass - ETA 5.18 minutes
+[1]5.5703,[2]7.0214,[3]7.4635,[4]8.1467,[5]8.4459,[6]7.9275,[7]7.8156,[8]7.7532,[9]7.4674,[10]7.4045,[11]7.5717,[12]7.6040,[13]7.6304,[14]7.7236,[15]7.8162,[16]7.7410,[17]7.7526,[18]7.8768,
+4.56.361.230 I Final estimate: PPL = 7.8768 +/- 0.13236
+

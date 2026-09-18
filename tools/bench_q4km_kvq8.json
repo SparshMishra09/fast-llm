@@ -1,0 +1,146 @@
+{
+  "label": "q4km_kvq8",
+  "model": "models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "draft": null,
+  "params": {
+    "model": "models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "draft": null,
+    "port": null,
+    "label": "q4km_kvq8",
+    "ctx": 8192,
+    "extra": "-ctk q8_0 -ctv q8_0 -c 8192",
+    "ngl": 99,
+    "spec_type": "process",
+    "n_evals": 24
+  },
+  "pps": null,
+  "tps": 80.92,
+  "tps_stream": 79.16,
+  "ttft_s": 0.044,
+  "wall_best_s": 3.71,
+  "tokens_best": 300,
+  "eval_score": "14/24",
+  "eval_pct": 58.3,
+  "details": [
+    {
+      "id": "math1",
+      "ok": true,
+      "text": "126"
+    },
+    {
+      "id": "math2",
+      "ok": false,
+      "text": "13.33"
+    },
+    {
+      "id": "math3",
+      "ok": false,
+      "text": "21"
+    },
+    {
+      "id": "math4",
+      "ok": false,
+      "text": "34"
+    },
+    {
+      "id": "math5",
+      "ok": true,
+      "text": "9"
+    },
+    {
+      "id": "math6",
+      "ok": false,
+      "text": "7"
+    },
+    {
+      "id": "cs1",
+      "ok": false,
+      "text": "Freeze"
+    },
+    {
+      "id": "cs2",
+      "ok": true,
+      "text": "Cold"
+    },
+    {
+      "id": "cs3",
+      "ok": false,
+      "text": "You shouldn't put a metal spoon in a running microwave because it can create an electrical short circuit, posing a fire hazard."
+    },
+    {
+      "id": "cs4",
+      "ok": true,
+      "text": "south"
+    },
+    {
+      "id": "fact1",
+      "ok": true,
+      "text": "Canberra"
+    },
+    {
+      "id": "fact2",
+      "ok": true,
+      "text": "Mercury"
+    },
+    {
+      "id": "fact3",
+      "ok": true,
+      "text": "William Shakespeare"
+    },
+    {
+      "id": "fact4",
+      "ok": true,
+      "text": "Au"
+    },
+    {
+      "id": "fact5",
+      "ok": true,
+      "text": "1945"
+    },
+    {
+      "id": "fact6",
+      "ok": true,
+      "text": "Heart"
+    },
+    {
+      "id": "reason1",
+      "ok": false,
+      "text": "Yes, it logically follows that some roses fade quickly. Since all roses are flowers and some flowers fade quickly, it follows that some roses must also fade quickly."
+    },
+    {
+      "id": "reason2",
+      "ok": false,
+      "text": "Mama"
+    },
+    {
+      "id": "code1",
+      "ok": true,
+      "text": "```python\ndef reverse_string(s):\n    return s[::-1]\n```"
+    },
+    {
+      "id": "code2",
+      "ok": true,
+      "text": "0\n1\n4"
+    },
+    {
+      "id": "lang1",
+      "ok": true,
+      "text": "The cat was chased by the dog."
+    },
+    {
+      "id": "lang2",
+      "ok": true,
+      "text": "cold"
+    },
+    {
+      "id": "fmt1",
+      "ok": false,
+      "text": "Primary colors are the colors that cannot be created by mixing other colors. They are:\n\n1. Red\n2. Blue\n3. Yellow"
+    },
+    {
+      "id": "fmt2",
+      "ok": false,
+      "text": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions, with shorter blue wavelengths being scattered more than longer red wavelengths, making the sky appear blue."
+    }
+  ]
+}

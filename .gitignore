@@ -1,0 +1,6 @@
+# Binaries and model weights are reproducible from public sources (see README.md)
+models/
+tools/llama.cpp/
+*.zip
+__pycache__/
+*.pyc
