@@ -65,9 +65,16 @@ ollama create fast-qwen -f Modelfile   # Modelfile points at the Q4_K_M GGUF
 ollama run fast-qwen
 ```
 
-The Ollama variant runs the Q4_K_M quant (~78 tok/s = 5.4× the original). Ollama doesn't expose
-llama.cpp's n-gram speculation / KV-quant flags, so the last ~6% of speed lives in the llama.cpp
-launch scripts above.
+Measured on the project machine: **40.65 tok/s** when the desktop's other apps are hogging VRAM
+(model split 38% CPU / 62% GPU), and ~78 tok/s when the GPU has ~1.5GB free — the 4GB card is
+shared with Chrome/Edge/Discord/etc., so close some of those before chatting for max speed.
+Even the CPU-split case is 2.8× the original model's speed.
+
+Ollama copies the GGUF into its own blob store (`~/.ollama/models`), so the source `models/`
+folder can be deleted after `ollama create` — the model keeps working.
+
+Note: Ollama doesn't expose llama.cpp's n-gram speculation / KV-quant flags, so the last ~6%
+of speed lives in the llama.cpp launch scripts above.
 
 ## Techniques applied
 
